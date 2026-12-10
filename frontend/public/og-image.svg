@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">CHRONOS — Haute Horlogerie</title><desc id="desc">Luxury watch collection preview in deep obsidian and champagne gold.</desc>
+  <defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F8E7B5"/><stop offset=".5" stop-color="#E4B849"/><stop offset="1" stop-color="#A37517"/></linearGradient><radialGradient id="glow"><stop stop-color="#C99726" stop-opacity=".2"/><stop offset="1" stop-color="#0B0D10" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1200" height="630" fill="#0B0D10"/><ellipse cx="880" cy="300" rx="410" ry="370" fill="url(#glow)"/>
+  <path d="M0 20h1200M0 610h1200" stroke="#E4B849" stroke-opacity=".23"/>
+  <g transform="translate(760 115)" fill="none" stroke="url(#gold)"><circle cx="170" cy="180" r="155" stroke-width="2"/><circle cx="170" cy="180" r="139" stroke-width="1" opacity=".55"/><circle cx="170" cy="180" r="112" stroke-width=".7" opacity=".4"/><path d="M170 28v28m0 248v28M18 180h28m248 0h28" stroke-width="3"/><path d="M170 95v85l57 34" stroke-width="5" stroke-linecap="round"/><circle cx="170" cy="180" r="6" fill="url(#gold)" stroke="none"/></g>
+  <g transform="translate(96 145)"><circle cx="30" cy="30" r="27" fill="none" stroke="url(#gold)" stroke-width="1.5"/><path d="M30 13v17l12 8" fill="none" stroke="url(#gold)" stroke-width="2" stroke-linecap="round"/><text x="82" y="44" fill="#F5F1E8" font-family="Georgia,'Times New Roman',serif" font-size="29" letter-spacing="7">CHRONOS</text></g>
+  <text x="96" y="320" fill="#F5F1E8" font-family="Georgia,'Times New Roman',serif" font-size="61">Timeless precision.</text>
+  <text x="96" y="395" fill="url(#gold)" font-family="Georgia,'Times New Roman',serif" font-size="61">Remarkable timepieces.</text>
+  <text x="100" y="454" fill="#A8A29E" font-family="Arial,sans-serif" font-size="17" letter-spacing="5">HAUTE HORLOGERIE  ·  CURATED COLLECTION</text>
+  <path d="M100 500h310" stroke="url(#gold)" stroke-width="1" opacity=".7"/>
+  <text x="100" y="548" fill="#D6D3D1" font-family="Arial,sans-serif" font-size="14" letter-spacing="3">DISCOVER THE CHRONOS COLLECTION</text>
+</svg>

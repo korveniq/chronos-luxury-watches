@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="100" viewBox="0 0 440 100" role="img" aria-labelledby="title desc">
+  <title id="title">CHRONOS</title><desc id="desc">Original CHRONOS horology wordmark and watch-inspired emblem.</desc>
+  <defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F8E7B5"/><stop offset=".48" stop-color="#E4B849"/><stop offset="1" stop-color="#A37517"/></linearGradient></defs>
+  <g transform="translate(8 8)" fill="none" stroke="url(#gold)">
+    <circle cx="42" cy="42" r="35" stroke-width="1.5"/><circle cx="42" cy="42" r="29" stroke-width=".7" opacity=".75"/>
+    <path d="M42 3v10M42 71v10M3 42h10M71 42h10" stroke-width="2"/>
+    <path d="M42 20v23l15 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="42" cy="42" r="2.5" fill="url(#gold)" stroke="none"/>
+  </g>
+  <text x="100" y="53" fill="#F5F1E8" font-family="Georgia,'Times New Roman',serif" font-size="38" letter-spacing="8">CHRONOS</text>
+  <text x="103" y="77" fill="#D9B354" font-family="Arial,sans-serif" font-size="9" letter-spacing="5">HAUTE HORLOGERIE</text>
+</svg>
